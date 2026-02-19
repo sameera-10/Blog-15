@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "title": "Cloud Computing Basics",
+    "content": "Cloud computing enables scalable, flexible and cost-efficient solutions for modern applications.",
+    "featured": true
+  },
+  {
+    "id": 2,
+    "title": "Web Development Journey",
+    "content": "HTML, CSS and JavaScript form the foundation of modern responsive web applications.",
+    "featured": false
+  },
+  {
+    "id": 3,
+    "title": "Mental Health Awareness",
+    "content": "Maintaining mental health is essential for productivity, focus and overall well-being.",
+    "featured": true
+  },
+  {
+    "id": 4,
+    "title": "Introduction to JavaScript",
+    "content": "JavaScript enables dynamic and interactive behavior in web applications.",
+    "featured": false
+  },
+  {
+    "id": 5,
+    "title": "Why Learn Cloud Computing?",
+    "content": "Cloud skills are highly in demand and help build scalable and distributed systems.",
+    "featured": false
+  },
+  {
+    "id": 6,
+    "title": "Cybersecurity Essentials",
+    "content": "Protecting systems from attacks is critical in today’s digital world.",
+    "featured": true
+  },
+  {
+    "id": 7,
+    "title": "Building Responsive Websites",
+    "content": "Responsive design ensures websites look good on all devices.",
+    "featured": false
+  },
+  {
+    "id": 8,
+    "title": "Artificial Intelligence Basics",
+    "content": "AI helps machines learn patterns and make intelligent decisions.",
+    "featured": false
+  },
+  {
+    "id": 9,
+    "title": "Importance of Data Structures",
+    "content": "Efficient data structures improve performance and optimize problem solving.",
+    "featured": false
+  }
+]
